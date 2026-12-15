@@ -1,0 +1,17 @@
+{
+  "name": "λ 工坊 · Lambda Workshop",
+  "short_name": "λ 工坊",
+  "description": "一个关于 λ 演算的解谜游戏：用机器造机器。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3ede2",
+  "theme_color": "#f3ede2",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
