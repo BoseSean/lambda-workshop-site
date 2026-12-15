@@ -1,5 +1,5 @@
 // generated at build time
-const CACHE = 'lambda-workshop-mxoicd9d';
+const CACHE = 'lambda-workshop-mxokdyli';
 const PRECACHE = ["./","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png","icons/favicon-32.png","assets/index-viIhPAmq.js","assets/index-C0oHX_cC.css"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
